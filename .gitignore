@@ -1,0 +1,39 @@
+# === 第三方 SDK 与运行期二进制（严禁入库） ===
+/src/third_party/
+/src/bin/
+# 便携数据目录（settings.ini / watermark_history.json / 日志，运行时生成）
+/src/bin/data/
+
+# === 构建中间产物（CMake / Visual Studio / MSBuild） ===
+/build/
+/build*/
+/out/
+Debug/
+Release/
+x64/
+Win32/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# === IDE 本地缓存与用户配置 ===
+.vs/
+.vscode/
+.trae/
+*.user
+*.suo
+*.ncb
+*.sdf
+
+# === 测试录制音视频产物与崩溃转储 ===
+/WPSRecorder/
+*.dmp
+*.mp4
+*.mov
+*.avi
+*.flv
+*.wav

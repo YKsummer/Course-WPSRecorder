@@ -1,0 +1,13 @@
+# WPSRecorder 第三方多媒体依赖交付校验清单（FFmpeg 6.1.3 Win7 ABI 共享库，x64）
+# 构建参数：--target-os=mingw32 --enable-shared --disable-static --enable-gpl --enable-libx264 --disable-mediafoundation --enable-w32threads
+# 宏锁定：-D_WIN32_WINNT=0x0601 -DWINVER=0x0601；另在 libavutil/time.c 关闭 MinGW clock_gettime/nanosleep 以彻底移除 libwinpthread 依赖
+93633cf5a7eaea27df2ba23040f1f4383afdf7f972fe6526a109e6504e3e7751  src/third_party/ffmpeg/bin/avcodec-60.dll
+9490655dd5c470845867fde3d9d9b6d5332232da6de45da7f28b8af4d27a7f1e  src/third_party/ffmpeg/bin/avdevice-60.dll
+840c9d91c1bb07884a8560ef04806721590b4e1b089a27d5ee516e8c85914f62  src/third_party/ffmpeg/bin/avfilter-9.dll
+1adb90b5bc737e6c302b29b2d7defc7e90fb16132be55b6a98eba69f8c4a42ca  src/third_party/ffmpeg/bin/avformat-60.dll
+c3f94c49c3280b78af7d1072aac603d3bd9ebd5d2c179c5f3defc87f44d74d74  src/third_party/ffmpeg/bin/avutil-58.dll
+dbe65c4c63c2013ad0ed1b4d619570e497203f3d57453f70c6593ad432435e11  src/third_party/ffmpeg/bin/ffmpeg.exe
+194a5d455041bf2a2df4a9f39859e0244b4a3d2233811ef4f4dba932604b221f  src/third_party/ffmpeg/bin/ffprobe.exe
+c5b9947c5f1ae3c894cbd420db808b5b03cd2a4bfbe7e5cc2e7575a65495222b  src/third_party/ffmpeg/bin/postproc-57.dll
+d049055ff0b00f2f497dc83445b7393c6084aa5189520352ead9b904a5dc014a  src/third_party/ffmpeg/bin/swresample-4.dll
+83523abd818515a4eef78edd8e878647bf31537c9f78570aed45dcc66dac1c6b  src/third_party/ffmpeg/bin/swscale-7.dll

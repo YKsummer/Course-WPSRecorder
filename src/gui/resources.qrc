@@ -1,0 +1,20 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/icons">
+        <file alias="logo.svg">resources/logo.svg</file>
+        <file alias="settings.svg">resources/settings.svg</file>
+        <file alias="minimize.svg">resources/minimize.svg</file>
+        <file alias="close.svg">resources/close.svg</file>
+        <file alias="record.svg">resources/record.svg</file>
+        <file alias="pause.svg">resources/pause.svg</file>
+        <file alias="play.svg">resources/play.svg</file>
+        <file alias="stop.svg">resources/stop.svg</file>
+        <file alias="eye.svg">resources/eye.svg</file>
+        <file alias="eye-off.svg">resources/eye-off.svg</file>
+        <file alias="trash.svg">resources/trash.svg</file>
+        <file alias="volume.svg">resources/volume.svg</file>
+        <file alias="volume-muted.svg">resources/volume-muted.svg</file>
+        <file alias="mic.svg">resources/mic.svg</file>
+        <file alias="mic-muted.svg">resources/mic-muted.svg</file>
+    </qresource>
+</RCC>
